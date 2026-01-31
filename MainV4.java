@@ -3,7 +3,7 @@ import java.util.Scanner;
 
 
 class TicTacToeModified {
-
+    //定义棋盘大小和胜利条件
     private static final int BOARD_SIZE = 5;
     private static final int LOSE_LENGTH = 3;
     private static final int WIN_LENGTH = 4;
